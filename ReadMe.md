@@ -2,6 +2,7 @@
 
 ## Folder Structure
 
+```
 Rock-Runner-2D/
 ├── .gitattributes
 ├── .gitignore
@@ -26,6 +27,7 @@ Rock-Runner-2D/
 │   └── packages-lock.json
 ├── ProjectSettings/
 └── ReadMe.md
+```
 
 ## CREDITS
 
