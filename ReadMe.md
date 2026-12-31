@@ -1,6 +1,6 @@
 # Rock Runner 2D
 
-## Folder Structure
+## 📂 Folder Structure
 
 ```
 Rock-Runner-2D/
@@ -29,7 +29,7 @@ Rock-Runner-2D/
 └── ReadMe.md
 ```
 
-## CREDITS
+## ©️ CREDITS
 
 1. Background Music:
    - Music Name: Easy Peasy
