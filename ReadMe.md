@@ -29,7 +29,7 @@ Rock-Runner-2D/
 └── ReadMe.md
 ```
 
-## ©️ CREDITS
+## ©️ Credits
 
 1. Background Music:
    - Music Name: Easy Peasy
